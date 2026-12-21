@@ -1,0 +1,13 @@
+{
+  "queries": 21303,
+  "instrumented_s": 7.884585,
+  "seconds": {
+    "reset_buffers": 0.000131,
+    "build_index": 0.002591,
+    "initialize_closed": 0.376273,
+    "record": 0.023274,
+    "project": 0.137943,
+    "compare_cells": 0.022521,
+    "restore_other": 0.057921
+  }
+}

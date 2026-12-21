@@ -1,0 +1,314 @@
+{
+  "revisions": {
+    "fresh": {
+      "total_s": 6.19823,
+      "queries": 264,
+      "updates": 204,
+      "certificates": 0,
+      "p95_ms": 70.4153,
+      "expansions": 4181140,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 6.30379,
+      "queries": 264,
+      "updates": 204,
+      "certificates": 0,
+      "p95_ms": 73.9575,
+      "expansions": 4181140,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 7.15528,
+      "queries": 264,
+      "updates": 204,
+      "certificates": 0,
+      "p95_ms": 83.3005,
+      "expansions": 4181140,
+      "hits": 1533350,
+      "probes": 2942348
+    },
+    "static": {
+      "total_s": 1.94273,
+      "queries": 264,
+      "updates": 204,
+      "certificates": 0,
+      "p95_ms": 28.3349,
+      "expansions": 676436,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 1.90487,
+      "queries": 264,
+      "updates": 204,
+      "certificates": 45,
+      "p95_ms": 29.2058,
+      "expansions": 672770,
+      "hits": 0,
+      "probes": 0
+    }
+  },
+  "few-cluster-repeated": {
+    "fresh": {
+      "total_s": 2.91961,
+      "queries": 114,
+      "updates": 84,
+      "certificates": 0,
+      "p95_ms": 78.4111,
+      "expansions": 1877026,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 3.02745,
+      "queries": 114,
+      "updates": 84,
+      "certificates": 0,
+      "p95_ms": 78.4984,
+      "expansions": 1877026,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 3.08154,
+      "queries": 114,
+      "updates": 84,
+      "certificates": 0,
+      "p95_ms": 83.3005,
+      "expansions": 1877026,
+      "hits": 1025545,
+      "probes": 1257630
+    },
+    "static": {
+      "total_s": 0.94985,
+      "queries": 114,
+      "updates": 84,
+      "certificates": 0,
+      "p95_ms": 34.192,
+      "expansions": 301363,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 0.93562,
+      "queries": 114,
+      "updates": 84,
+      "certificates": 19,
+      "p95_ms": 32.233,
+      "expansions": 299710,
+      "hits": 0,
+      "probes": 0
+    }
+  },
+  "empty_64_64": {
+    "fresh": {
+      "total_s": 0.33576,
+      "queries": 84,
+      "updates": 64,
+      "certificates": 0,
+      "p95_ms": 9.699,
+      "expansions": 266155,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 0.33257,
+      "queries": 84,
+      "updates": 64,
+      "certificates": 0,
+      "p95_ms": 9.68,
+      "expansions": 266155,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 0.33848,
+      "queries": 84,
+      "updates": 64,
+      "certificates": 0,
+      "p95_ms": 7.012,
+      "expansions": 266155,
+      "hits": 113708,
+      "probes": 133431
+    },
+    "static": {
+      "total_s": 0.193,
+      "queries": 84,
+      "updates": 64,
+      "certificates": 0,
+      "p95_ms": 1.3461,
+      "expansions": 37072,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 0.18897,
+      "queries": 84,
+      "updates": 64,
+      "certificates": 32,
+      "p95_ms": 1.3823,
+      "expansions": 34834,
+      "hits": 0,
+      "probes": 0
+    }
+  },
+  "many-spread-alternating": {
+    "fresh": {
+      "total_s": 3.27862,
+      "queries": 150,
+      "updates": 120,
+      "certificates": 0,
+      "p95_ms": 67.5985,
+      "expansions": 2304114,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 3.27634,
+      "queries": 150,
+      "updates": 120,
+      "certificates": 0,
+      "p95_ms": 71.3262,
+      "expansions": 2304114,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 4.07374,
+      "queries": 150,
+      "updates": 120,
+      "certificates": 0,
+      "p95_ms": 78.2913,
+      "expansions": 2304114,
+      "hits": 507805,
+      "probes": 1684718
+    },
+    "static": {
+      "total_s": 0.99287,
+      "queries": 150,
+      "updates": 120,
+      "certificates": 0,
+      "p95_ms": 22.3609,
+      "expansions": 375073,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 0.96925,
+      "queries": 150,
+      "updates": 120,
+      "certificates": 26,
+      "p95_ms": 23.8608,
+      "expansions": 373060,
+      "hits": 0,
+      "probes": 0
+    }
+  },
+  "room-64-64-16": {
+    "fresh": {
+      "total_s": 3.68609,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 81.7315,
+      "expansions": 2480402,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 3.75795,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 84.433,
+      "expansions": 2480402,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 4.19123,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 90.5335,
+      "expansions": 2480402,
+      "hits": 990985,
+      "probes": 1901028
+    },
+    "static": {
+      "total_s": 1.04447,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 43.561,
+      "expansions": 482694,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 1.03848,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 10,
+      "p95_ms": 43.3955,
+      "expansions": 481816,
+      "hits": 0,
+      "probes": 0
+    }
+  },
+  "warehouse-10-20-10-2-2": {
+    "fresh": {
+      "total_s": 2.17638,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 45.7872,
+      "expansions": 1434583,
+      "hits": 0,
+      "probes": 0
+    },
+    "suffix": {
+      "total_s": 2.21326,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 43.3383,
+      "expansions": 1434583,
+      "hits": 0,
+      "probes": 0
+    },
+    "cache": {
+      "total_s": 2.62557,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 53.7145,
+      "expansions": 1434583,
+      "hits": 428657,
+      "probes": 907889
+    },
+    "static": {
+      "total_s": 0.70527,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 0,
+      "p95_ms": 9.9501,
+      "expansions": 156670,
+      "hits": 0,
+      "probes": 0
+    },
+    "combined": {
+      "total_s": 0.67742,
+      "queries": 90,
+      "updates": 70,
+      "certificates": 3,
+      "p95_ms": 8.3034,
+      "expansions": 156120,
+      "hits": 0,
+      "probes": 0
+    }
+  }
+}

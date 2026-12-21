@@ -1,0 +1,14 @@
+{
+  "queries": 21303,
+  "instrumented_s": 18.688639,
+  "seconds": {
+    "copy_forecast": 0.40285,
+    "allocate_index": 2.467494,
+    "replace_cache": 1.536921,
+    "initialize_closed": 2.416856,
+    "record": 0.055225,
+    "project": 0.16418,
+    "compare_cells": 0.03778,
+    "restore_other": 0.075309
+  }
+}

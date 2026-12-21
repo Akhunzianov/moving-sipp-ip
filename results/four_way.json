@@ -1,0 +1,112 @@
+{
+  "sequences": 312,
+  "queries": 21303,
+  "updates": 20991,
+  "reused": 16106,
+  "seconds": {
+    "astar": 15.323899,
+    "static": 2.262152,
+    "combined": 1.497798,
+    "combined_cache": 1.4642
+  },
+  "first_seconds": {
+    "astar": 0.502348,
+    "static": 0.812281,
+    "combined": 0.807298,
+    "combined_cache": 0.817034
+  },
+  "preprocessing_seconds": {
+    "astar": 0.48315,
+    "static": 0.482278,
+    "combined": 0.482326,
+    "combined_cache": 0.487259
+  },
+  "update_seconds": {
+    "astar": 14.820174,
+    "static": 1.449201,
+    "combined": 0.689693,
+    "combined_cache": 0.646438
+  },
+  "search_seconds": {
+    "astar": 11.842891,
+    "static": 0.433746,
+    "combined": 0.54856,
+    "combined_cache": 0.504359
+  },
+  "p95_ms": {
+    "astar": 0.72859,
+    "static": 0.13997,
+    "combined": 0.17094,
+    "combined_cache": 0.16509
+  },
+  "by_map": {
+    "Sydney_2_256": {
+      "astar": 1.065252,
+      "static": 1.266548,
+      "combined": 0.775514,
+      "combined_cache": 0.768612
+    },
+    "empty_64_64": {
+      "astar": 0.139253,
+      "static": 0.114764,
+      "combined": 0.066156,
+      "combined_cache": 0.063909
+    },
+    "random128": {
+      "astar": 0.518451,
+      "static": 0.327428,
+      "combined": 0.238265,
+      "combined_cache": 0.235459
+    },
+    "room-64-64-16": {
+      "astar": 13.121129,
+      "static": 0.35746,
+      "combined": 0.282743,
+      "combined_cache": 0.261734
+    },
+    "warehouse-10-20-10-2-2": {
+      "astar": 0.479814,
+      "static": 0.195951,
+      "combined": 0.135119,
+      "combined_cache": 0.134485
+    }
+  },
+  "updates_by_map": {
+    "Sydney_2_256": {
+      "astar": 0.801501,
+      "static": 0.807226,
+      "combined": 0.316921,
+      "combined_cache": 0.302173
+    },
+    "empty_64_64": {
+      "astar": 0.115886,
+      "static": 0.080027,
+      "combined": 0.032255,
+      "combined_cache": 0.029655
+    },
+    "random128": {
+      "astar": 0.398801,
+      "static": 0.161232,
+      "combined": 0.073415,
+      "combined_cache": 0.069262
+    },
+    "room-64-64-16": {
+      "astar": 13.08042,
+      "static": 0.302883,
+      "combined": 0.228439,
+      "combined_cache": 0.208107
+    },
+    "warehouse-10-20-10-2-2": {
+      "astar": 0.423565,
+      "static": 0.097832,
+      "combined": 0.038662,
+      "combined_cache": 0.037241
+    }
+  },
+  "hits": 448710,
+  "probes": 786448,
+  "wins": 309,
+  "cache_slower": 95,
+  "saved_pct": 33.79,
+  "cache_cost_pct": -2.24
+}

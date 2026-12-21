@@ -1,0 +1,107 @@
+{
+  "sequences": 312,
+  "queries": 21303,
+  "updates": 20991,
+  "reused": 16106,
+  "seconds": {
+    "astar": 20.908128,
+    "static": 8.824845,
+    "combined": 8.074194,
+    "combined_cache": 8.095236
+  },
+  "first_seconds": {
+    "astar": 7.394745,
+    "static": 7.405672,
+    "combined": 7.398206,
+    "combined_cache": 7.457161
+  },
+  "preprocessing_seconds": null,
+  "update_seconds": {
+    "astar": 13.513028,
+    "static": 1.417295,
+    "combined": 0.676233,
+    "combined_cache": 0.635505
+  },
+  "search_seconds": {
+    "astar": 10.70806,
+    "static": 0.41668,
+    "combined": 0.534798,
+    "combined_cache": 0.491978
+  },
+  "p95_ms": {
+    "astar": 0.71556,
+    "static": 0.14847,
+    "combined": 0.17063,
+    "combined_cache": 0.16345
+  },
+  "by_map": {
+    "Sydney_2_256": {
+      "astar": 5.953328,
+      "static": 5.915205,
+      "combined": 5.426439,
+      "combined_cache": 5.472192
+    },
+    "empty_64_64": {
+      "astar": 0.417077,
+      "static": 0.383996,
+      "combined": 0.336866,
+      "combined_cache": 0.335604
+    },
+    "random128": {
+      "astar": 1.385587,
+      "static": 1.174313,
+      "combined": 1.088379,
+      "combined_cache": 1.081981
+    },
+    "room-64-64-16": {
+      "astar": 12.115571,
+      "static": 0.560024,
+      "combined": 0.484758,
+      "combined_cache": 0.46777
+    },
+    "warehouse-10-20-10-2-2": {
+      "astar": 1.036565,
+      "static": 0.791307,
+      "combined": 0.737753,
+      "combined_cache": 0.737689
+    }
+  },
+  "updates_by_map": {
+    "Sydney_2_256": {
+      "astar": 0.821144,
+      "static": 0.809236,
+      "combined": 0.323868,
+      "combined_cache": 0.309927
+    },
+    "empty_64_64": {
+      "astar": 0.110398,
+      "static": 0.076855,
+      "combined": 0.030725,
+      "combined_cache": 0.028184
+    },
+    "random128": {
+      "astar": 0.377967,
+      "static": 0.159239,
+      "combined": 0.07507,
+      "combined_cache": 0.070279
+    },
+    "room-64-64-16": {
+      "astar": 11.841051,
+      "static": 0.282392,
+      "combined": 0.210163,
+      "combined_cache": 0.192586
+    },
+    "warehouse-10-20-10-2-2": {
+      "astar": 0.362468,
+      "static": 0.089573,
+      "combined": 0.036406,
+      "combined_cache": 0.03453
+    }
+  },
+  "hits": 448710,
+  "probes": 786448,
+  "wins": 305,
+  "cache_slower": 128,
+  "saved_pct": 8.51,
+  "cache_cost_pct": 0.26
+}

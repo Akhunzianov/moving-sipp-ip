@@ -1,0 +1,33 @@
+{
+  "visibility": {
+    "4": {
+      "outcomes": {
+        "no_path": 58,
+        "conflict": 2
+      },
+      "decisions": 399
+    },
+    "10": {
+      "outcomes": {
+        "arrived": 38,
+        "no_path": 20,
+        "conflict": 2
+      },
+      "decisions": 2569
+    },
+    "20": {
+      "outcomes": {
+        "arrived": 53,
+        "no_path": 6,
+        "conflict": 1
+      },
+      "decisions": 3961
+    },
+    "all": {
+      "outcomes": {
+        "arrived": 60
+      },
+      "decisions": 264
+    }
+  }
+}

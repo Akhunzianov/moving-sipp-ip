@@ -1,0 +1,910 @@
+{
+  "outcome": "arrived",
+  "tick": 180,
+  "events": [
+    {
+      "state": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "tick": 0,
+      "visible": [],
+      "versions": [],
+      "reservations": [],
+      "result": {
+        "status": "solved",
+        "cost_ticks": 140,
+        "certified": false,
+        "expansions": 14,
+        "hits": 0,
+        "misses": 0,
+        "steps": [
+          {
+            "action": "accelerate",
+            "from": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "to": [
+              2,
+              4,
+              0,
+              1
+            ],
+            "start": 0,
+            "end": 40
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              4,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              5,
+              0,
+              1
+            ],
+            "start": 40,
+            "end": 45
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              5,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              6,
+              0,
+              1
+            ],
+            "start": 45,
+            "end": 50
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              6,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              7,
+              0,
+              1
+            ],
+            "start": 50,
+            "end": 55
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              7,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              8,
+              0,
+              1
+            ],
+            "start": 55,
+            "end": 60
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              8,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              9,
+              0,
+              1
+            ],
+            "start": 60,
+            "end": 65
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              9,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              10,
+              0,
+              1
+            ],
+            "start": 65,
+            "end": 70
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              10,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              11,
+              0,
+              1
+            ],
+            "start": 70,
+            "end": 75
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              11,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              12,
+              0,
+              1
+            ],
+            "start": 75,
+            "end": 80
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              12,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              13,
+              0,
+              1
+            ],
+            "start": 80,
+            "end": 85
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              13,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              14,
+              0,
+              1
+            ],
+            "start": 85,
+            "end": 90
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              14,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              15,
+              0,
+              1
+            ],
+            "start": 90,
+            "end": 95
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              15,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "start": 95,
+            "end": 100
+          },
+          {
+            "action": "brake",
+            "from": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              20,
+              0,
+              0
+            ],
+            "start": 100,
+            "end": 140
+          }
+        ]
+      }
+    },
+    {
+      "state": [
+        2,
+        4,
+        0,
+        1
+      ],
+      "tick": 40,
+      "visible": [
+        0
+      ],
+      "versions": [
+        0
+      ],
+      "reservations": [
+        [
+          0,
+          11,
+          0,
+          140
+        ],
+        [
+          0,
+          12,
+          0,
+          300
+        ]
+      ],
+      "result": {
+        "status": "solved",
+        "cost_ticks": 140,
+        "certified": true,
+        "expansions": 0,
+        "hits": 0,
+        "misses": 0,
+        "steps": [
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              4,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              5,
+              0,
+              1
+            ],
+            "start": 40,
+            "end": 45
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              5,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              6,
+              0,
+              1
+            ],
+            "start": 45,
+            "end": 50
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              6,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              7,
+              0,
+              1
+            ],
+            "start": 50,
+            "end": 55
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              7,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              8,
+              0,
+              1
+            ],
+            "start": 55,
+            "end": 60
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              8,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              9,
+              0,
+              1
+            ],
+            "start": 60,
+            "end": 65
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              9,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              10,
+              0,
+              1
+            ],
+            "start": 65,
+            "end": 70
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              10,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              11,
+              0,
+              1
+            ],
+            "start": 70,
+            "end": 75
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              11,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              12,
+              0,
+              1
+            ],
+            "start": 75,
+            "end": 80
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              12,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              13,
+              0,
+              1
+            ],
+            "start": 80,
+            "end": 85
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              13,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              14,
+              0,
+              1
+            ],
+            "start": 85,
+            "end": 90
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              14,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              15,
+              0,
+              1
+            ],
+            "start": 90,
+            "end": 95
+          },
+          {
+            "action": "cruise",
+            "from": [
+              2,
+              15,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "start": 95,
+            "end": 100
+          },
+          {
+            "action": "brake",
+            "from": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              20,
+              0,
+              0
+            ],
+            "start": 100,
+            "end": 140
+          }
+        ]
+      }
+    },
+    {
+      "state": [
+        2,
+        8,
+        0,
+        1
+      ],
+      "tick": 60,
+      "visible": [
+        0,
+        1
+      ],
+      "versions": [
+        0,
+        0
+      ],
+      "reservations": [
+        [
+          0,
+          11,
+          0,
+          140
+        ],
+        [
+          0,
+          12,
+          0,
+          300
+        ],
+        [
+          0,
+          16,
+          0,
+          70
+        ],
+        [
+          1,
+          16,
+          0,
+          90
+        ],
+        [
+          2,
+          16,
+          70,
+          160
+        ],
+        [
+          3,
+          16,
+          100,
+          180
+        ],
+        [
+          4,
+          16,
+          160,
+          300
+        ]
+      ],
+      "result": {
+        "status": "solved",
+        "cost_ticks": 207,
+        "certified": false,
+        "expansions": 10,
+        "hits": 0,
+        "misses": 0,
+        "steps": [
+          {
+            "action": "brake",
+            "from": [
+              2,
+              8,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              12,
+              0,
+              0
+            ],
+            "start": 60,
+            "end": 100
+          },
+          {
+            "action": "wait",
+            "from": [
+              2,
+              12,
+              0,
+              0
+            ],
+            "to": [
+              2,
+              12,
+              0,
+              0
+            ],
+            "start": 100,
+            "end": 127
+          },
+          {
+            "action": "accelerate",
+            "from": [
+              2,
+              12,
+              0,
+              0
+            ],
+            "to": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "start": 127,
+            "end": 167
+          },
+          {
+            "action": "brake",
+            "from": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              20,
+              0,
+              0
+            ],
+            "start": 167,
+            "end": 207
+          }
+        ]
+      }
+    },
+    {
+      "state": [
+        2,
+        12,
+        0,
+        0
+      ],
+      "tick": 100,
+      "visible": [
+        0,
+        1
+      ],
+      "versions": [
+        0,
+        1
+      ],
+      "reservations": [
+        [
+          0,
+          11,
+          0,
+          140
+        ],
+        [
+          0,
+          12,
+          0,
+          300
+        ],
+        [
+          0,
+          16,
+          0,
+          70
+        ],
+        [
+          1,
+          16,
+          0,
+          90
+        ],
+        [
+          2,
+          16,
+          70,
+          120
+        ],
+        [
+          3,
+          16,
+          100,
+          140
+        ],
+        [
+          4,
+          16,
+          120,
+          300
+        ]
+      ],
+      "result": {
+        "status": "solved",
+        "cost_ticks": 180,
+        "certified": false,
+        "expansions": 2,
+        "hits": 0,
+        "misses": 0,
+        "steps": [
+          {
+            "action": "accelerate",
+            "from": [
+              2,
+              12,
+              0,
+              0
+            ],
+            "to": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "start": 100,
+            "end": 140
+          },
+          {
+            "action": "brake",
+            "from": [
+              2,
+              16,
+              0,
+              1
+            ],
+            "to": [
+              2,
+              20,
+              0,
+              0
+            ],
+            "start": 140,
+            "end": 180
+          }
+        ]
+      }
+    }
+  ],
+  "executed": [
+    {
+      "action": "accelerate",
+      "from": [
+        2,
+        0,
+        0,
+        0
+      ],
+      "to": [
+        2,
+        4,
+        0,
+        1
+      ],
+      "start": 0,
+      "end": 40
+    },
+    {
+      "action": "cruise",
+      "from": [
+        2,
+        4,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        5,
+        0,
+        1
+      ],
+      "start": 40,
+      "end": 45
+    },
+    {
+      "action": "cruise",
+      "from": [
+        2,
+        5,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        6,
+        0,
+        1
+      ],
+      "start": 45,
+      "end": 50
+    },
+    {
+      "action": "cruise",
+      "from": [
+        2,
+        6,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        7,
+        0,
+        1
+      ],
+      "start": 50,
+      "end": 55
+    },
+    {
+      "action": "cruise",
+      "from": [
+        2,
+        7,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        8,
+        0,
+        1
+      ],
+      "start": 55,
+      "end": 60
+    },
+    {
+      "action": "brake",
+      "from": [
+        2,
+        8,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        12,
+        0,
+        0
+      ],
+      "start": 60,
+      "end": 100
+    },
+    {
+      "action": "accelerate",
+      "from": [
+        2,
+        12,
+        0,
+        0
+      ],
+      "to": [
+        2,
+        16,
+        0,
+        1
+      ],
+      "start": 100,
+      "end": 140
+    },
+    {
+      "action": "brake",
+      "from": [
+        2,
+        16,
+        0,
+        1
+      ],
+      "to": [
+        2,
+        20,
+        0,
+        0
+      ],
+      "start": 140,
+      "end": 180
+    }
+  ],
+  "radius": 9,
+  "method": "combined"
+}

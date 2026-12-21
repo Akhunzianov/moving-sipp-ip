@@ -1,0 +1,12 @@
+{
+  "sequences": 312,
+  "queries": 21303,
+  "seconds": {
+    "combined": 18.100804,
+    "combined_cache": 24.69985
+  },
+  "hits": 448710,
+  "probes": 786448,
+  "hit_pct": 57.06,
+  "change_pct": 36.46
+}

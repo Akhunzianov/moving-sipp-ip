@@ -1,0 +1,48 @@
+{
+  "states": 835136,
+  "repeats": 12,
+  "by_map": {
+    "Sydney_2_256": {
+      "sequences": 57,
+      "build_ms": 19.612496,
+      "explicit_heap_ms": 77.257319,
+      "implicit_heap_ms": 32.378007,
+      "dial_ms": 3.995351,
+      "speedup": 19.337
+    },
+    "empty_64_64": {
+      "sequences": 65,
+      "build_ms": 1.544959,
+      "explicit_heap_ms": 4.537564,
+      "implicit_heap_ms": 2.706879,
+      "dial_ms": 0.301625,
+      "speedup": 15.044
+    },
+    "random128": {
+      "sequences": 59,
+      "build_ms": 5.562327,
+      "explicit_heap_ms": 16.193759,
+      "implicit_heap_ms": 8.270969,
+      "dial_ms": 1.94684,
+      "speedup": 8.318
+    },
+    "room-64-64-16": {
+      "sequences": 71,
+      "build_ms": 1.389607,
+      "explicit_heap_ms": 3.733193,
+      "implicit_heap_ms": 2.097722,
+      "dial_ms": 0.467048,
+      "speedup": 7.993
+    },
+    "warehouse-10-20-10-2-2": {
+      "sequences": 60,
+      "build_ms": 3.585222,
+      "explicit_heap_ms": 10.439954,
+      "implicit_heap_ms": 5.828481,
+      "dial_ms": 0.752437,
+      "speedup": 13.875
+    }
+  },
+  "weighted_speedup": 14.859,
+  "weighted_graph_pct": 28.42
+}

@@ -1,0 +1,7 @@
+{
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "radius": 10,
+  "warmup": 1,
+  "repeats": 3,
+  "compiler": "g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0"
+}

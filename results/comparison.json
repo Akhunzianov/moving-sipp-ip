@@ -1,0 +1,30 @@
+{
+  "episodes": 60,
+  "requests": 2569,
+  "updates": 2509,
+  "faster_than_static": 58,
+  "astar": {
+    "total_s": 2.287212,
+    "expansions": 5353402,
+    "certificates": 0,
+    "p95_ms": 0.67032
+  },
+  "fresh": {
+    "total_s": 4.105326,
+    "expansions": 8424866,
+    "certificates": 0,
+    "p95_ms": 7.35376
+  },
+  "static": {
+    "total_s": 0.68372,
+    "expansions": 210483,
+    "certificates": 0,
+    "p95_ms": 0.17311
+  },
+  "combined": {
+    "total_s": 0.536588,
+    "expansions": 88891,
+    "certificates": 1866,
+    "p95_ms": 0.17358
+  }
+}
