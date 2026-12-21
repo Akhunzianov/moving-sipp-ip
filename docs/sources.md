@@ -1,7 +1,7 @@
 # Источники и границы сравнения
 
 - [Safe Interval Path Planning With Kinodynamic Constraints](https://arxiv.org/abs/2302.00776). Исходная задача SIPP-IP с разгоном и торможением. Ali и Yakovlev описывают SIPP-IP и сравнивают его с A* по времени. Все измерения здесь сделаны на наших реализациях на C++17 с одинаковой моделью движения и общим форматом входа.
-- [PathPlanning/SIPP-IP, ревизия 77ca749](https://github.com/PathPlanning/SIPP-IP/tree/77ca7491345c00b1cec7d0b88fe96cc561e0be25). Карты и времена контакта манёвров. Уведомление MIT сохранено в [LICENSE](../LICENSE).
+- [PathPlanning/SIPP-IP, ревизия 77ca749](https://github.com/PathPlanning/SIPP-IP/tree/77ca7491345c00b1cec7d0b88fe96cc561e0be25). Карты и времена контакта манёвров. [Исходная лицензия MIT и уведомление об авторских правах](../THIRD_PARTY_NOTICES.md).
 - [D* Lite](https://www.cs.cmu.edu/~maxim/files/dlite_tro05.pdf). Близкая идея повторного поиска при изменении стоимостей. Для честного сравнения здесь нужен адаптер графа с абсолютным временем и кинематикой. Обычный пространственный граф не различает занятость одной клетки в разные такты. Чисел для D* Lite не приводим.
 - [Real-time Safe Interval Path Planning](https://dwthomas.github.io/publication/rtsipp-socs-24.pdf). Смежная постановка с бюджетом на принятие решения. Мы оцениваем полный поиск оптимального продолжения по текущему прогнозу. Результаты этих постановок напрямую не сопоставляем.
 
