@@ -55,14 +55,51 @@ make test
 
 [Сравнение с A* и SIPP-IP](docs/radius_study.md) · [Методика и команды запуска](experiments/protocol.md) · [Измерения](results/radius_study/) · [Другие эксперименты](docs/results.md)
 
-## Где искать код
+## Структура репозитория
 
-| Задача | Файлы |
+| Папка | Что в ней |
 |---|---|
-| Поиск пути на C++ | [SIPP-IP](src/planners/fresh.hpp), [A* по времени](src/planners/time_astar.hpp) |
-| Повторное использование расчётов | [Проверка пути](src/moving/suffix_planner.hpp), [кэш переходов](src/planners/projection_cache.hpp) |
-| Симуляция на Python | [Исполнение плана](robot/episode.py), [видимость и прогнозы](robot/world.py) |
-| Эксперименты | [Карты](maps/), [сценарии](experiments/suite/), [измерения](experiments/) |
+| [`src/`](src/) | Планировщики на C++ и модель движения робота |
+| [`robot/`](robot/) | Симулятор на Python. Определяет видимые препятствия, обновляет прогнозы и проверяет манёвры |
+| [`examples/`](examples/) | Готовые сценарии JSON, эталонные ответы и анимации поездок |
+| [`maps/`](maps/) | Пять карт с расположением стен и проходимых клеток |
+| [`experiments/`](experiments/) | Скрипты запуска экспериментов и расчёта метрик. В [`suite/`](experiments/suite/) лежат входные сценарии |
+| [`results/`](results/) | Замеры по запросам, исходы поездок и итоговые таблицы для каждой серии экспериментов |
+| [`notebooks/`](notebooks/) | [Блокнот Jupyter](notebooks/visualization.ipynb) для разбора поездок и скрипты создания GIF |
+| [`tests/`](tests/) | Тесты поиска, кэша, эвристики, симулятора и расчёта метрик. Запуск через `make test` |
+| [`docs/`](docs/) | Описание алгоритма, инструкции и отчёты. В [`figures/`](docs/figures/) лежат графики |
+| `build/` | Локальная папка для исполняемых файлов и результатов запусков. Создаётся при сборке |
+
+<details>
+<summary>Где искать реализацию алгоритмов в src/</summary>
+
+| Папка | Назначение |
+|---|---|
+| [`src/apps/`](src/apps/) | Чтение запросов от симулятора и вывод найденного пути |
+| [`src/core/`](src/core/) | Состояние робота, допустимые манёвры и интервалы занятости клеток |
+| [`src/planners/`](src/planners/) | [A* по времени](src/planners/time_astar.hpp), [SIPP-IP](src/planners/fresh.hpp), [эвристика](src/planners/static_distance.hpp) и [кэш переходов](src/planners/projection_cache.hpp) |
+| [`src/moving/`](src/moving/) | [Проверка оставшегося пути](src/moving/suffix_planner.hpp) и запуск нового поиска из текущего состояния |
+
+</details>
+
+<details>
+<summary>Какие измерения хранятся в results/</summary>
+
+| Папка внутри `results/` | Содержание |
+|---|---|
+| [`radius_study/`](results/radius_study/) | Основная серия на пяти картах при пяти режимах обзора |
+| [`density_pilot/`](results/density_pilot/) | Время перепланирования при разной плотности препятствий в радиусе 20 клеток |
+| [`heuristic/`](results/heuristic/) | Сравнение способов построения статической эвристики |
+| [`cache_study/`](results/cache_study/) | Профилирование кэша до и после оптимизации |
+| [`cache_current/`](results/cache_current/) | Замеры текущей реализации с кэшем и без него |
+| [`cache_effect/`](results/cache_effect/) | Раннее сравнение затрат на кэш при радиусе 10 клеток |
+| [`four_way/`](results/four_way/) | Сравнение четырёх вариантов планирования при радиусе 10 клеток |
+| [`full/`](results/full/) | Исходы поездок и ответы планировщиков в первой большой серии |
+| [`timing/`](results/timing/) | Время обработки запросов в этой серии и список совпадающих записей |
+| [`comparison/`](results/comparison/) | Пилотное сравнение методов при радиусе 10 клеток |
+| [`revisions/`](results/revisions/) | Пилотное сравнение при изменении траекторий и полном обзоре |
+
+</details>
 
 СПбГУ, «Методы и алгоритмы эвристического поиска», осень 2026
 
