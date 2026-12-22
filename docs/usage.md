@@ -14,9 +14,24 @@ python3 -m robot examples/crossing.json --method combined_cache --radius 9 --out
 
 | Параметр | Значение по умолчанию | Как изменить |
 |---|---|---|
+| `--list-profiles` | Выключен | Вывести имена профилей из файла suite и выйти без запуска |
+| `--profile` | Обязателен для запуска из suite | Имя одного профиля изменения траекторий |
 | `--method` | `combined` | Выберите один из режимов ниже |
 | `--radius` | Значение из JSON, при отсутствии поля полный обзор | Целое число клеток или `all` |
 | `--output` | `build/demo` | Каталог для файла `trace.json` |
+
+### Запуск из набора экспериментов
+
+[Файлы suite](../experiments/suite/) хранят общую карту и исходные траектории в `world`, а варианты изменений в `profiles`. Команда берёт выбранный вариант и подставляет его в `revisions`. Для обычного сценария из [examples](../examples/) параметр `--profile` не нужен.
+
+```sh
+file=experiments/suite/empty_64_64__seed-1009__p-0_02.json.gz
+python3 -m robot "$file" --list-profiles
+python3 -m robot "$file" --profile few-cluster-near --radius 20 \
+  --method combined_cache --output build/suite-example
+```
+
+В этом примере робот прибывает на такте 680 после 58 запросов. Чтобы повторить поездку с полным обзором, замените `--radius 20` на `--radius all` и укажите другой каталог вывода. Для [полной серии измерений](../experiments/protocol.md) используйте `make radius-study JOBS=4`.
 
 ### Режимы поиска
 

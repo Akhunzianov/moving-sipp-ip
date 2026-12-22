@@ -45,6 +45,29 @@ make test
 
 [Формат JSON, выбор алгоритма и радиуса обзора](docs/usage.md)
 
+## Запуск сценариев из suite
+
+В [`experiments/suite/`](experiments/suite/) каждый файл `.json.gz` содержит одну расстановку и девять вариантов изменения траекторий. Распаковывать файлы вручную не нужно. После `make` выполните команды из корня проекта.
+
+**Одна поездка.** Посмотрите список профилей и выберите один через `--profile`.
+
+```sh
+file=experiments/suite/empty_64_64__seed-1009__p-0_02.json.gz
+python3 -m robot "$file" --list-profiles
+python3 -m robot "$file" --profile few-cluster-near --radius 20 \
+  --method combined_cache --output build/suite-example
+```
+
+Ожидаемый результат — `arrived 680`. Запись поездки сохранится в `build/suite-example/trace.json`.
+
+**Весь набор.** Сравнение пяти методов на 450 сценариях при пяти режимах обзора. Нужны Linux, `taskset` и около 12 ГБ свободного места.
+
+```sh
+make radius-study JOBS=4
+```
+
+Итоговая сводка — `build/radius-study/summary.json`. [Подробности запуска](experiments/protocol.md).
+
 ## Основные результаты
 
 На **2 250 поездках** по пяти картам Incremental SIPP-IP сократил суммарное время планирования **на 22,7%** по сравнению с SIPP-IP с нуля (с 67,96 до 52,54 с). На всех 135 336 запросах оба метода дали одинаковые ответы о наличии пути и времени прибытия по текущему прогнозу.
