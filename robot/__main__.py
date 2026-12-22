@@ -1,11 +1,11 @@
 """Run one moving-start episode and save its trace."""
 import argparse
-import gzip
 import json
 from pathlib import Path
 
 from .episode import simulate
 from .native import METHODS
+from .scenarios import read_input, select_world
 
 
 def compact(trace):
@@ -17,28 +17,13 @@ def compact(trace):
 
 
 def load_world(path, profile=None, list_profiles=False):
-    """Read a standalone world or combine a suite layout with one set of revisions."""
-    opener = gzip.open if path.suffix == ".gz" else open
-    with opener(path, "rt", encoding="utf-8") as source:
-        data = json.load(source)
-    if not isinstance(data, dict):
-        raise ValueError("Expected a JSON object")
-
-    if "profiles" not in data:
-        if profile is not None or list_profiles:
-            raise ValueError("--profile and --list-profiles require a suite file")
-        return data
-
-    profiles = data["profiles"]
-    if not isinstance(profiles, dict) or not profiles or not isinstance(data.get("world"), dict):
-        raise ValueError("Expected a suite file with a world and named profiles")
+    data = read_input(path)
     if list_profiles:
-        print(*sorted(profiles), sep="\n")
+        if "profiles" not in data:
+            raise ValueError("--list-profiles requires a suite file")
+        print(*sorted(data["profiles"]), sep="\n")
         return None
-    if profile not in profiles:
-        reason = "Specify --profile" if profile is None else f"Unknown profile {profile!r}"
-        raise ValueError(f"{reason}. Available profiles: {', '.join(sorted(profiles))}")
-    return dict(data["world"], revisions=profiles[profile])
+    return select_world(data, profile)
 
 
 def main():

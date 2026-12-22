@@ -141,10 +141,16 @@ def frame(world, trace, tick, title, show_hidden=True):
     return image
 
 
-def animate(world, trace, destination, title, stride=2, pause=True):
-    """Sample a simulation, keeping exact decision frames and the final state."""
+def animate(world, trace, destination, title, stride=2, pause=True, max_frames=None):
+    """Include all decisions by default. Bound memory for long notebook previews."""
     marks = {e["tick"] for e in trace["events"]}
     ticks = sorted(set(range(0, trace["tick"], stride)) | marks | {trace["tick"]})
+    if max_frames is not None and len(ticks) > max_frames:
+        if max_frames < 2:
+            raise ValueError("A preview needs at least two frames")
+        # Sample in simulation time, always including the start and finish.
+        stride = trace["tick"] / (max_frames - 1)
+        ticks = [round(i * stride) for i in range(max_frames)]
     durations = [max(20, round((b-a)*100/stride)) + (950 if pause and a in marks else 0)
                  for a, b in zip(ticks, ticks[1:])] + [1800]
     frames = [frame(world, trace, t, title).quantize(colors=128) for t in ticks]

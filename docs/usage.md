@@ -113,4 +113,6 @@ python3 -m pip install -r notebooks/requirements.txt
 jupyter lab notebooks/visualization.ipynb
 ```
 
+Для просмотра сценария из `experiments/suite/` выполните первые две ячейки с кодом. Выберите файл, профиль, обзор и метод, затем нажмите **Запустить**. Ползунок **Такт** показывает любой момент поездки. Кнопка **Создать GIF** записывает до 120 кадров в `build/notebook/suite.gif` и показывает анимацию в блокноте.
+
 Команда `make gifs` пересоздаёт анимации [перекрёстка](../examples/crossing.gif) и [склада](../examples/warehouse.gif). Команда `make comparison-gif` строит [сравнение трёх методов](../examples/comparison.gif) с помощью отдельной сборки `build/trace`.

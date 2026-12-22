@@ -1,3 +1,4 @@
 Pillow>=10
 ipykernel>=6
 jupyterlab>=4
+ipywidgets>=8
